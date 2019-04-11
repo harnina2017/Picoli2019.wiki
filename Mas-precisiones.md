@@ -1,4 +1,4 @@
-Capital inicial del estado 100.000
+Capital inicial del estado 100.000<br>
 Gastos por ser:
 sueldo del trabajador 730
 subsidio del menor 365
