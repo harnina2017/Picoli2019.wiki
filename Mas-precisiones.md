@@ -1,0 +1,1 @@
+Capital inicial del estado 100.000
